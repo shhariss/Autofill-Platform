@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Autofill v1 — Backend Harness",
+  "version": "0.1.0",
+  "description": "Manual top-level form scanner for the local Autofill backend.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1:8080/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" }
+}

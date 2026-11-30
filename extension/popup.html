@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Autofill v1</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>Autofill v1</h1>
+    <p>Local backend harness. Use synthetic data only.</p>
+    <form id="login">
+      <label>Email <input id="email" type="email" required /></label
+      ><label>Password <input id="password" type="password" required /></label
+      ><button>Sign in</button>
+    </form>
+    <section id="actions" hidden>
+      <button id="logout">Sign out</button>
+      <p>
+        Scanning sends supported form metadata and entered values to your local
+        backend and may save them.
+      </p>
+      <label
+        ><input id="consent" type="checkbox" /> This page contains only
+        synthetic data.</label
+      ><button id="scan">Scan and resolve</button
+      ><button id="apply" disabled>Apply matched answers</button>
+      <ul id="results"></ul>
+    </section>
+    <p id="status" role="status"></p>
+    <script src="popup.js"></script>
+  </body>
+</html>
